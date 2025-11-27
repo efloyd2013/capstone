@@ -1,0 +1,89 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Untitled Document</title>
+<link href="https://fonts.googleapis.com/css2?family=Yesteryear&display=swap" rel="stylesheet">
+<style>
+	} @font-face {
+        font-family: Georgia;
+        src: url("../Georgia.ttf");
+	} main p {
+        font: 15pt/1.4em Georgia, serif;
+        width: 51ch;
+        margin: 24px auto;
+		} h1 {
+        font: 70pt/1.4em 'Yesteryear';
+        text-align: center;
+        margin-bottom: 15px;
+   
+	} #bg {
+        width: 650px;
+        height: 324px;
+        margin: 0 auto;
+        background: url("bgg.jpg");
+        overflow: hidden;
+    } #woman {
+        width: 230px;
+        height: 300px;
+        z-index: 2;
+        position:relative;
+        top: -25px;
+        left: 10px;
+        animation-name: letsgo;
+        animation-duration: 11s;
+        animation-fill-mode: forwards;
+        animation-play-state: paused;
+    } button {
+        width: 50px;
+        height: 50px;
+        background: lightpink;
+        border-radius: 50%;
+        top: 10px;
+        position: relative;
+        left: 10px;
+        display: block;
+        cursor: pointer;
+    } @keyframes letsgo {
+        0% {left: 0px;}
+        100% {left: 120vw;}
+		} h3 {	
+		position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 40px;
+            background: pink;
+            border-radius: 12px;
+            font: 14pt/2.6em Georgia;
+            text-align: center;
+            text-decoration: none;
+            color: black;
+            z-index: 1000;
+    } h3:hover {
+        background-color: antiquewhite;
+        transition: background 0.5s;
+
+    }
+</style>
+</head>
+
+<body>
+	<a href="index3.html">
+	 <h3>Home</h3></a>
+	<h1>About Page</h1>
+    <div id="bg">
+        <button onClick="document.getElementById('woman').style.animationPlayState='running';">Go!</button>
+        <img id="woman" src="woman.PNG" />
+    </div>
+    <main>
+        <p>My name is Emani, and I’m a digital portrait designer with a passion for transforming faces, emotions, and stories into vibrant works of art. For as long as I can remember, I’ve been drawn to the beauty of expression—the curve of a smile, the depth in someone’s eyes, the personality hidden in the smallest details. What started as a simple hobby has grown into a craft that allows me to blend creativity, technology, and storytelling into one seamless experience.
+Digital portrait design gives me the freedom to explore color, texture, and style in ways that traditional mediums cannot. Every piece I create is built with intention, from soft, painterly strokes to bold, stylized lines that bring each portrait to life. My goal is not only to capture a person’s likeness, but to reflect their energy, their spirit, and the unique moments that define them.
+On this website, you will find a growing collection of my work, each portrait created with careful attention to detail and a genuine love for the process. Whether I’m illustrating a warm family moment, a powerful character design, or a personalized gift for someone special, I approach every project with dedication and an artist’s eye for authenticity.
+I believe that art has the ability to connect us—across cultures, experiences, and even through a single captured moment. That’s why I strive to create portraits that feel meaningful, personal, and full of life. If you’re looking for artwork that celebrates who you are or honors someone close to your heart, I would be honored to bring your vision to life.
+Thank you for visiting, and I hope my work inspires you as much as the people behind it inspire me. Welcome to my world of digital portrait design.</p>
+        </main>
+    
+</body>
+</html>
